@@ -1,9 +1,14 @@
-torch==2.10.0+cu128 torchvision==0.25.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+# Mirrors the %pip cell in Qwen3-VL-finetune.ipynb exactly.
+# --extra-index-url (not --index-url): PyPI stays the primary index so
+# transformers/peft/etc. resolve; the PyTorch index only supplies the
+# CUDA-variant torch wheels.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+transformers==5.13.0
+peft==0.19.1
 bitsandbytes==0.49.2
 accelerate==1.14.0
 datasets==5.0.0
-sentencepiece==0.2.1
 safetensors==0.8.0
-peft==0.19.1
-transformers==5.13.0
-trl==1.8.0

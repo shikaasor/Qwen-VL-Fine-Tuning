@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private working files — not part of the submission
+insights.md
+assessment_task.md
+Qwen3-VL-finetune-proposed.ipynb
